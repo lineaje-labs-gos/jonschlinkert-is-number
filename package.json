@@ -1,14 +1,21 @@
 {
   "name": "is-number",
   "description": "Returns true if the value is a number. comprehensive tests.",
-  "version": "3.0.0",
+  "version": "3.0.0-lineaje-01",
   "homepage": "https://github.com/jonschlinkert/is-number",
   "author": "Jon Schlinkert (https://github.com/jonschlinkert)",
   "contributors": [
     "Charlike Mike Reagent (http://www.tunnckocore.tk)",
-    "Jon Schlinkert <jon.schlinkert@sellside.com> (http://twitter.com/jonschlinkert)"
+    "Jon Schlinkert <jon.schlinkert@sellside.com> (http://twitter.com/jonschlinkert)",
+    {
+      "name": "Lineaje DepFixer",
+      "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
+    }
   ],
-  "repository": "jonschlinkert/is-number",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lineaje-labs-gos/jonschlinkert-is-number"
+  },
   "bugs": {
     "url": "https://github.com/jonschlinkert/is-number/issues"
   },
