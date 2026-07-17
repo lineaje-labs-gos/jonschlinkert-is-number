@@ -31,7 +31,7 @@
     "test": "mocha"
   },
   "dependencies": {
-    "kind-of": "^3.0.2"
+    "kind-of": ">=6.0.3"
   },
   "devDependencies": {
     "benchmarked": "^0.2.5",
@@ -86,5 +86,11 @@
       "verb",
       "verb-generate-readme"
     ]
+  },
+  "overrides": {
+    "kind-of": ">=6.0.3"
+  },
+  "resolutions": {
+    "kind-of": ">=6.0.3"
   }
 }
